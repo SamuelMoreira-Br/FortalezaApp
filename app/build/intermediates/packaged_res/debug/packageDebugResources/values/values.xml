@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEQMA4GA1UECxMHQW5kcm9pZDERMA8GA1UEAxMIQW5kcm9pZCA=
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZA==
+        </item>
+    </string-array>
+    <string-array name="problem_categories">
+        <item>🕳️ Buraco na via</item>
+        <item>🗑️ Lixo irregular</item>
+        <item>💡 Iluminação danificada</item>
+        <item>🌊 Alagamento / Esgoto</item>
+        <item>🏗️ Obra irregular</item>
+        <item>🌳 Árvore de risco</item>
+        <item>📍 Outro</item>
+    </string-array>
+    <color name="black">#000000</color>
+    <color name="done_bg">#E8F5E9</color>
+    <color name="done_text">#2E7D32</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_border">#E0E0E0</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="green_text">#2E7D32</color>
+    <color name="icon_bg">#1A00897B</color>
+    <color name="orange">#E64A19</color>
+    <color name="orange_light">#FF5722</color>
+    <color name="pending_bg">#FFF8E1</color>
+    <color name="pending_text">#F57F17</color>
+    <color name="status_bar">#00695C</color>
+    <color name="teal">#00897B</color>
+    <color name="teal_dark">#00695C</color>
+    <color name="teal_light">#E0F2F1</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_mid">#424242</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="header_padding_top">48dp</dimen>
+    <dimen name="icon_inner">36dp</dimen>
+    <dimen name="icon_size">56dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <string name="add_photo">Adicionar foto</string>
+    <string name="app_name">Fortal Digital</string>
+    <string name="back">Voltar</string>
+    <string name="btn_enter">ENTRAR</string>
+    <string name="btn_no_register">Não tenho cadastro</string>
+    <string name="call">Ligar</string>
+    <string name="cep_hint">CEP (ex: 60000-000)</string>
+    <string name="click_here">CLIQUE AQUI</string>
+    <string name="contatos_cat">SERVIÇOS PÚBLICOS</string>
+    <string name="contatos_desc">Contatos de secretarias, ouvidoria e outros setores da prefeitura.</string>
+    <string name="contatos_title">CONTATOS PÚBLICOS</string>
+    <string name="cpf_hint">CPF (ex: 000.000.000-00)</string>
+    <string name="empty_records">Nenhum registro ainda.\nUse a aba Novo Registro para começar.</string>
+    <string name="err_fill_desc">Descreva o problema</string>
+    <string name="err_fill_fields">Preencha CPF e CEP</string>
+    <string name="iptu_cat">FINANCEIRO</string>
+    <string name="iptu_desc">Consulte e acompanhe seus impostos e taxas municipais, como IPTU.</string>
+    <string name="iptu_title">IPTU &amp; IMPOSTOS</string>
+    <string name="login_subtitle">PREFEITURA</string>
+    <string name="login_tagline">Tudo em um só lugar</string>
+    <string name="login_title">Fortaleza</string>
+    <string name="map">Ver no Mapa</string>
+    <string name="my_records">Meus Registros</string>
+    <string name="new_record">Novo Registro</string>
+    <string name="permission_camera">Permissão de câmera necessária</string>
+    <string name="problem_category">Categoria do problema</string>
+    <string name="problem_desc">Descrição do problema</string>
+    <string name="problem_desc_hint">Descreva o problema com detalhes…</string>
+    <string name="reclame_cat">GERAL</string>
+    <string name="reclame_desc">Registre problemas da cidade: buracos, lixo ou iluminação danificada.</string>
+    <string name="reclame_title">RECLAME AQUI</string>
+    <string name="saude_cat">SAÚDE</string>
+    <string name="saude_desc">Postos de atendimento e agente de saúde responsável pela sua região.</string>
+    <string name="saude_title">SAÚDE +</string>
+    <string name="search_hint">Buscar secretaria ou serviço…</string>
+    <string name="send">ENVIAR REGISTRO</string>
+    <string name="services">SERVIÇOS</string>
+    <string name="success_sent">✅ Registro enviado com sucesso!</string>
+    <string name="welcome_btn">Explorar o App</string>
+    <style name="BtnPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="android:fontFamily">@font/montserrat_bold</item>
+    </style>
+    <style name="CardStyle" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+    <style name="ChipAction" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/teal</item>
+        <item name="android:textColor">@color/teal</item>
+        <item name="android:textSize">12sp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+    <style name="Theme.FortalezaApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorPrimaryVariant">@color/teal_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/teal_dark</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+    <style name="Theme.FortalezaApp.Gray" parent="Theme.FortalezaApp">
+        <item name="android:windowBackground">@color/gray_light</item>
+    </style>
+    <style name="Theme.FortalezaApp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logofortal</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/white</item>
+        <item name="postSplashScreenTheme">@style/Theme.FortalezaApp</item>
+    </style>
+</resources>
